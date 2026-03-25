@@ -11,7 +11,7 @@ resource "aws_instance" "example" {
   }
 }
 resource "aws_s3_bucket" "example_bucket" {
-  bucket = "terraform-bucket-OIDC-12345"
+  bucket = "terraform-bucket-oidc-12345"
 
   tags = {
     Name        = "Terraform-S3-Bucket"
